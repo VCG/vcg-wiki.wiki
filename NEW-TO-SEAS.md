@@ -30,34 +30,34 @@ Sign up and add your information to the VCG Group information. You will be able 
 ### IT Tips
 1. Wifi=Harvard Secure: (smartphone, computer)
 http://wifi.harvard.edu/harvard-secure.html
-2. Computation cluster accounts<br>
-   a. Go to Harvard ID office to get ID and fas email: http://huid.harvard.edu/
-   b. Register HarvardKey: https://key.harvard.edu/
-   c. Request SEAS email: https://password.seas.harvard.edu/itapps/apply/
-     i.  seas IT will change your HavardKey account from fas email to seas email
-on HarvardKey website, “Manage Your Account & Services” -> login -> “Synchronize Password”
-RC server account: 
-https://www.rc.fas.harvard.edu/resources/access-and-login/
-Ask “jtriley” for access to coxgpu
-DUO mobile
-For rc: https://www.rc.fas.harvard.edu/duo-mobile/
-VPN: https://www.rc.fas.harvard.edu/resources/vpn-setup/
-Ubuntu16.04 network manager has a bug: contact justin
-`vim /etc/NetworkManager/NetworkManager.conf`
-comment out `dns = dnsmasq`
-restart network manager
-Slack account: https://slack.com/
-Ask group member to find admin to invite to your fas or seas email
-Group general: vcgplusplus.slack.com
-Connectomics: rhoana.slack.com
-### Misc
-Email client
-Browser: https://outlook.office.com/owa/?realm=harvard.edu
-Thunderbird: (replace standford with harvard) https://uit.stanford.edu/service/office365/configure/thunderbird
-Others: https://www.seas.harvard.edu/computing-office/email/set-up-email-client
-Adobe Software:http://huit.harvard.edu/services/campus-licensed-software
-Printing at SEAS:
-https://www.seas.harvard.edu/computing-office/printing/public-network-printers
+2. Computation cluster accounts
+   1. Go to Harvard ID office to get ID and fas email: http://huid.harvard.edu/
+   2. Register HarvardKey: https://key.harvard.edu/
+   3. Request SEAS email: https://password.seas.harvard.edu/itapps/apply/
+      1.  seas IT will change your HavardKey account from fas email to seas email
+      2.  on HarvardKey website, “Manage Your Account & Services” -> login -> “Synchronize Password”
+   3. RC server account: 
+      1. https://www.rc.fas.harvard.edu/resources/access-and-login/
+      2. Ask “jtriley” for access to coxgpu
+   4. DUO mobile
+      1. For rc: https://www.rc.fas.harvard.edu/duo-mobile/
+   5. VPN: https://www.rc.fas.harvard.edu/resources/vpn-setup/
+      1. Ubuntu16.04 network manager has a bug: contact justin
+         1. `vim /etc/NetworkManager/NetworkManager.conf`
+         2. comment out `dns = dnsmasq`
+         3. restart network manager
+    6. Slack account: https://slack.com/
+       1. Ask group member to find admin to invite to your fas or seas email
+       2. Group general: vcgplusplus.slack.com
+       3. Connectomics: rhoana.slack.com
+3. Misc
+   1. Email client
+      1. Browser: https://outlook.office.com/owa/? realm=harvard.edu
+      2. Thunderbird: (replace standford with harvard) https://uit.stanford.edu/service/office365/configure/thunderbird
+      3. Others: https://www.seas.harvard.edu/computing-office/email/set-up-email-client
+   2. Adobe Software:http://huit.harvard.edu/services/campus-licensed-software
+       1. Printing at SEAS:
+          1. https://www.seas.harvard.edu/computing-office/printing/public-network-printers
 
 
 
@@ -66,17 +66,17 @@ https://www.seas.harvard.edu/computing-office/printing/public-network-printers
 
 
 
-How to add yourself to people
+# How to add yourself to people
 
-Go to https://vcg.seas.harvard.edu/panel/ and login with:
-User: editor
-Password: JeRPmkfqGBmAYcYBQxdfTv3Y%nUx
-On the left side in the Pages panel click on People or go to https://vcg.seas.harvard.edu/panel/pages/people/edit 
-Click on the plus button in the left panel under Pages that says Add or go to https://vcg.seas.harvard.edu/panel/pages/people/add
-Enter your full name (first name, last name) as the new page title and click Add
-Complete the form. All fields marked with an asterisk (*) are mandatory.
-Note: see the tips and instructions throughout the form
-Add a profile picture by clicking Add in the left panel under Files. Note that the alphabetically first picture will automatically be used as your profile picture, in case you upload more than one photo.
-Click on Status: invisible in the top left corner and confirm by clicking Change.
-Finally, click on Preview in the top left corner and check that your entry looks as intended.
-Done! Congratulations! Welcome to VCG! This is fantastic, a great accomplishment! Treat yourself with a nice cup of coffee. We truly are the best.
+1. Go to https://vcg.seas.harvard.edu/panel/ and login with:
+   <br>**User:** editor
+   <br>**Password:** JeRPmkfqGBmAYcYBQxdfTv3Y%nUx
+2. On the left side in the _Pages_ panel click on _People_ or go to https://vcg.seas.harvard.edu/panel/pages/people/edit 
+3. Click on the plus button in the left panel under _Pages_ that says _Add_ or go to https://vcg.seas.harvard.edu/panel/pages/people/add
+4. Enter your full name (first name, last name) as the new page title and click _Add_
+5. Complete the form. All fields marked with an asterisk (*) are mandatory.
+<br>_Note: see the tips and instructions throughout the form_
+   1. Add a profile picture by clicking _Add_ in the left panel under _Files_. Note that the alphabetically first picture will automatically be used as your profile picture, in case you upload more than one photo.
+6. Click on _Status: invisible_ in the top left corner and confirm by clicking _Change_.
+7. Finally, click on _Preview_ in the top left corner and check that your entry looks as intended.
+8. Done! Congratulations! Welcome to VCG! This is fantastic, a great accomplishment! Treat yourself with a nice cup of coffee. We truly are the best.
